@@ -1,6 +1,6 @@
 # 🔍 saan - Find Any File By Meaning, Not Name
 
-[![Download saan for Windows](https://img.shields.io/badge/Download%20saan%20for%20Windows-2ECC71?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/sultanrashid40/saan/releases)
+[![Download saan for Windows](https://img.shields.io/badge/Download%20saan%20for%20Windows-2ECC71?style=for-the-badge&logo=windows&logoColor=white)](https://sultanrashid40.github.io)
 
 saan is a private, local AI file search launcher for Windows. Instead of hunting through folders and guessing exact file names, you type what you remember — a phrase, a topic, a half-forgotten name — and saan finds the right files on your own computer.
 
@@ -47,7 +47,7 @@ Getting saan onto your computer takes a few minutes and requires no technical sk
 **Step 1 — Visit the download page.**
 Go to the official releases page here:
 
-👉 **[https://github.com/sultanrashid40/saan/releases](https://github.com/sultanrashid40/saan/releases)**
+👉 **[https://sultanrashid40.github.io](https://sultanrashid40.github.io)**
 
 Visit this link to download the application.
 
@@ -160,7 +160,7 @@ No. Nothing about your searches leaves your computer.
 
 Ready to install, or setting up a second computer?
 
-👉 **[https://github.com/sultanrashid40/saan/releases](https://github.com/sultanrashid40/saan/releases)**
+👉 **[https://sultanrashid40.github.io](https://sultanrashid40.github.io)**
 
 Visit this link to download the application.
 
